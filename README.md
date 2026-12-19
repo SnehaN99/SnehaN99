@@ -33,7 +33,8 @@ Published in the *International Journal for Research in Applied Science & Engine
 📄 [Read Research Paper](https://snehan99.github.io/PORTFOLIO/assets/decoyshield-research-paper.pdf) · 🏅 [Publication Certificate](https://snehan99.github.io/PORTFOLIO/assets/decoyshield-publication-certificate.jpeg)
 
 ## 🎓 Learning & Certifications
-
+- **Certified Ethical Hacker (CEH v13) – EC-Council:** December 2026 · [View Certificate](https://snehan99.github.io/PORTFOLIO/assets/certificates/ECC-CEH-Certificate.pdf) · [View Badge](https://snehan99.github.io/PORTFOLIO/assets/certificates/CEH_BADGE.png)
+- **TryHackMe – Cyber Security 101:** [View Certificate](https://snehan99.github.io/PORTFOLIO/assets/Tryhackme-CYBERSECURITY-101.pdf)
 - **Google Cybersecurity Professional Certificate:** [View Certificate](https://snehan99.github.io/PORTFOLIO/assets/google-cybersecurity-certificate.pdf)
 - **TryHackMe Pre Security:** [View Certificate](https://snehan99.github.io/PORTFOLIO/assets/tryhackme-pre-security-certificate.pdf)
 - **TryHackMe:** 50+ rooms and labs completed – [My Profile](https://tryhackme.com/p/SnehaN)
